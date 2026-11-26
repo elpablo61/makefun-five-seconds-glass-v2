@@ -1,0 +1,1 @@
+{"description":"Five Seconds to Explain the Glass — the one sentence a house cat says after knocking a glass off the table.","license":"MIT","main":"main.ts","name":"makefun-five-seconds-glass-v2","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
